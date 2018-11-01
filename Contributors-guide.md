@@ -1,9 +1,17 @@
-> This page intends to help developers who want to contribute changes to LastChanges plugin
+
+## Introduction
+
+This page intends to help developers who want to contribute changes to LastChanges plugin.
+
+## Jenkins plugin development
+
+Following are the steps to help you understanding how Jenkins plugin development work:
+
+* Read [Jenkins plugin developer docs](https://jenkins.io/doc/developer/) to get the general idea;
+* [Run and debug the plugin locally](https://github.com/jenkinsci/last-changes-plugin#running-it-locally) to understand its mechanics.
 
 
-The first think to do is to [run and debug the plugin locally](https://github.com/jenkinsci/last-changes-plugin#running-it-locally) to understand its mechanics.
-
-Secondly read [Jenkins plugin developer docs](https://jenkins.io/doc/developer/).
+## Plugin architecture
 
 The architecture is almost the same for every Jenkins plugin.
 
@@ -16,3 +24,11 @@ The page which shows the project diff is [located here](https://github.com/jenki
 [CommitRenderer](https://github.com/jenkinsci/last-changes-plugin/blob/master/src/main/java/com/github/jenkins/lastchanges/CommitRenderer.java) is responsible by [`commits` page](https://github.com/jenkinsci/last-changes-plugin/blob/master/src/main/resources/com/github/jenkins/lastchanges/LastChangesBuildAction/commit.jelly) which shows the diff of a single commit. The link to the commit page, passing a commit id as url param, [is here](https://github.com/jenkinsci/last-changes-plugin/blob/0b726e9a3cba8f5283c8c05f1d30675aba1dd728/src/main/resources/com/github/jenkins/lastchanges/LastChangesBuildAction/index.jelly#L128)  
 
 The diff implementation itself is done [here](https://github.com/jenkinsci/last-changes-plugin/tree/master/src/main/java/com/github/jenkins/lastchanges/impl). Currently it expects a single repo, you may have to change it to support multiple one. I actually don't know if it is possible to create a single diff among different repositories.
+ 
+== Adding a new feature
+
+First thing to do before starting the development of a new feature [is to open an issue](https://github.com/jenkinsci) and discuss it. 
+
+After that fork this repository and work on the feature and then file a pull request. 
+
+A pre requisite for having the PR accepted is that the **build must be passing**, this implies that [plugin tests](https://github.com/jenkinsci/last-changes-plugin/tree/master/src/test/java/com/github/jenkins/lastchanges) must be green. 
