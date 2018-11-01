@@ -27,7 +27,7 @@ The diff implementation itself is done [here](https://github.com/jenkinsci/last-
  
 ## Adding a new feature
 
-First thing to do before starting the development of a new feature [is to open an issue](https://github.com/jenkinsci) and discuss it. 
+First thing to do before starting the development of a new feature [is to open an issue](https://github.com/jenkinsci/last-changes-plugin/issues) and discuss it. 
 
 After that fork this repository and work on the feature and then file a pull request. 
 
