@@ -25,7 +25,7 @@ The page which shows the project diff is [located here](https://github.com/jenki
 
 The diff implementation itself is done [here](https://github.com/jenkinsci/last-changes-plugin/tree/master/src/main/java/com/github/jenkins/lastchanges/impl). Currently it expects a single repo, you may have to change it to support multiple one. I actually don't know if it is possible to create a single diff among different repositories.
  
-== Adding a new feature
+## Adding a new feature
 
 First thing to do before starting the development of a new feature [is to open an issue](https://github.com/jenkinsci) and discuss it. 
 
