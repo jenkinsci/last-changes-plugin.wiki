@@ -1,7 +1,7 @@
 
 ## Introduction
 
-This page intends to help developers who want to contribute changes to LastChanges plugin.
+This page intends to help developers who want to contribute to LastChanges plugin.
 
 ## Jenkins plugin development
 
